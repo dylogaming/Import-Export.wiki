@@ -8,7 +8,9 @@ Bulk exporting works but can open a pop-up window for each asset, basically requ
 
 This asset solves that problem by bulk exporting the assets to a specific folder, and in the target project, you can bulk import with a click of a button.
 
-This was currently made focusing on animation sequence assets, but I have goals to make this work with the following (if possible):
-* Characters/Meshes/Skeletons
-* Materials
-* Particles
+This was currently works for:
+* Animations
+* Skeletal Meshes (without materials)
+* Static Meshes (without materials)
+
+I will look into seeing how to seamless export meshes with their materials & textures intact in future updates
